@@ -1,0 +1,14 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/jaswanthsai1/oauth-cimd-probe-20261220/client-min.json",
+  "client_name": "probe-min",
+  "redirect_uris": [
+    "https://dcjc09p9kbiqmb1tlk5gjc1txzi1691hi.oast.site/cb"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
