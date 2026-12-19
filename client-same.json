@@ -1,0 +1,14 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/jaswanthsai1/oauth-cimd-probe-20261220/client-same.json",
+  "client_name": "probe-same",
+  "redirect_uris": [
+    "https://cdn.jsdelivr.net/gh/jaswanthsai1/oauth-cimd-probe-20261220/cb"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
