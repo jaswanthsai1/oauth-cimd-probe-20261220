@@ -1,0 +1,16 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/jaswanthsai1/oauth-cimd-probe-20261220/client-pk-uri.json",
+  "client_name": "probe-client-pk-uri.json",
+  "redirect_uris": [
+    "https://cdn.jsdelivr.net/gh/jaswanthsai1/oauth-cimd-probe-20261220/cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "client_credentials"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "private_key_jwt",
+  "jwks_uri": "https://cdn.jsdelivr.net/gh/jaswanthsai1/oauth-cimd-probe-20261220/jwks.json"
+}
