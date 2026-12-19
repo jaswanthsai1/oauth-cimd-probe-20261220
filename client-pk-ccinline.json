@@ -1,0 +1,23 @@
+{
+  "client_name": "probe-pk-ccinline",
+  "redirect_uris": [
+    "https://cdn.jsdelivr.net/gh/jaswanthsai1/oauth-cimd-probe-20261220/cb"
+  ],
+  "grant_types": [
+    "client_credentials"
+  ],
+  "token_endpoint_auth_method": "private_key_jwt",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "RSA",
+        "use": "sig",
+        "alg": "RS256",
+        "kid": "probe-kid-1",
+        "n": "sqZYYZpmkextToyt0jFSzdEC_h9NcAbI-v2_vfJoZ-exd9wRAfwLAIbknilkdAHIslndjPHOCJ1nJY2CVEdx8nZy97ULK0VyzKigJeqCRhtvUte5f4Ls86C9FlqvG2aZoI0fjw0krm0ALEar8wtyFCeDBMa9tCRDoGAHv4z-USN1nHRURXtwN0qe6hVgSYlfaIU3bq7mplvoriROpbFQy9zmaobtUtHpVHVjfrgj00xTSc9HS3zoGPTFpy9p9cSbtpSs7OkR535Mi0KehN-_VsKzHoYpj_0nRfU1nFpO04nTPoHqcZ-Q_2IXyJOUa7h9KDTAf99VOipMTMpOSVhuBw",
+        "e": "AQAB"
+      }
+    ]
+  },
+  "client_id": "https://cdn.jsdelivr.net/gh/jaswanthsai1/oauth-cimd-probe-20261220/client-pk-ccinline.json"
+}
