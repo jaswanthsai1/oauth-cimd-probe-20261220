@@ -1,0 +1,8 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/jaswanthsai1/oauth-cimd-probe-20261220/client-pk-nokey.json",
+  "client_name": "probe-client-pk-nokey.json",
+  "grant_types": [
+    "client_credentials"
+  ],
+  "token_endpoint_auth_method": "private_key_jwt"
+}
