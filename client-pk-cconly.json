@@ -1,0 +1,10 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/jaswanthsai1/oauth-cimd-probe-20261220/client-pk-cconly.json",
+  "client_name": "probe-pk-cconly",
+  "grant_types": [
+    "client_credentials"
+  ],
+  "token_endpoint_auth_method": "private_key_jwt",
+  "jwks_uri": "https://cdn.jsdelivr.net/gh/jaswanthsai1/oauth-cimd-probe-20261220/jwks.json",
+  "scope": "openid"
+}
