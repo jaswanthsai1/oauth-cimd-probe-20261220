@@ -1,0 +1,1 @@
+{"client_id":"https://cdn.jsdelivr.net/gh/jaswanthsai1/oauth-cimd-probe-20261220@main/brightsec-probe.json","client_name":"brightsec-probe","redirect_uris":["https://httpbin.org/get"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none","scope":"mcp offline_access"}
