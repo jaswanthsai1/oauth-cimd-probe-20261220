@@ -1,0 +1,27 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/jaswanthsai1/oauth-cimd-probe-20261220@main/reach-r8-extra.json",
+  "client_name": "reach-extra",
+  "redirect_uris": [
+    "https://example.com/cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp",
+  "client_uri": "https://0191804320f9d3ec.a36tsfa4wouj.opentunnel.xyz/r9/client-uri",
+  "logo_uri": "https://0191804320f9d3ec.a36tsfa4wouj.opentunnel.xyz/r9/logo-uri",
+  "tos_uri": "https://0191804320f9d3ec.a36tsfa4wouj.opentunnel.xyz/r9/tos-uri",
+  "policy_uri": "https://0191804320f9d3ec.a36tsfa4wouj.opentunnel.xyz/r9/policy-uri",
+  "jwks_uri": "https://0191804320f9d3ec.a36tsfa4wouj.opentunnel.xyz/r9/jwks-uri",
+  "sector_identifier_uri": "https://0191804320f9d3ec.a36tsfa4wouj.opentunnel.xyz/r9/sector",
+  "request_uris": [
+    "https://0191804320f9d3ec.a36tsfa4wouj.opentunnel.xyz/r9/request-uri"
+  ],
+  "initiate_login_uri": "https://0191804320f9d3ec.a36tsfa4wouj.opentunnel.xyz/r9/initiate-login",
+  "service_documentation": "https://0191804320f9d3ec.a36tsfa4wouj.opentunnel.xyz/r9/service-doc"
+}

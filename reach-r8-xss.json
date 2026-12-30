@@ -1,0 +1,18 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/jaswanthsai1/oauth-cimd-probe-20261220@main/reach-r8-xss.json",
+  "client_name": "<b>agent-cimd-mark</b> \"quoted\"",
+  "redirect_uris": [
+    "https://example.com/cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp",
+  "client_uri": "https://0191804320f9d3ec.a36tsfa4wouj.opentunnel.xyz/r9/client-uri",
+  "logo_uri": "https://0191804320f9d3ec.a36tsfa4wouj.opentunnel.xyz/r9/logo-uri"
+}

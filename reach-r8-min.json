@@ -1,0 +1,7 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/jaswanthsai1/oauth-cimd-probe-20261220@main/reach-r8-min.json",
+  "client_name": "reach-min",
+  "redirect_uris": [
+    "https://example.com/cb"
+  ]
+}
